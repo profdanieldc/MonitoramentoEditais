@@ -1,12 +1,12 @@
 {
-  "gerado_em": "2026-12-10T09:12:07+00:00",
+  "gerado_em": "2026-12-11T03:02:41+00:00",
   "fontes": {
     "sted-ufma": {
       "nome": "STED/UFMA",
-      "ultima_rodada": "2026-12-10T09:11:03+00:00",
+      "ultima_rodada": "2026-12-11T03:01:27+00:00",
       "itens_ultima_rodada": 10,
       "falhas_seguidas": 0,
-      "ultimo_resultado": "2026-12-10",
+      "ultimo_resultado": "2026-12-11",
       "sigla": "UFMA",
       "cor": "#1F5C3D",
       "logo": null
@@ -16,8 +16,8 @@
       "sigla": "SECTI",
       "cor": "#8A4B10",
       "logo": null,
-      "ultima_rodada": "2026-12-10T09:11:06+00:00",
-      "falhas_seguidas": 4,
+      "ultima_rodada": "2026-12-11T03:01:38+00:00",
+      "falhas_seguidas": 5,
       "itens_ultima_rodada": 10,
       "ultimo_resultado": "2026-12-05"
     }
@@ -185,7 +185,7 @@
       "fonte_nome": "STED/UFMA",
       "descricao": "Edital Nº 21/2026 - STED",
       "publicado_em": null,
-      "modificado_em": "2026-11-30",
+      "modificado_em": "2026-12-10",
       "prazo": null,
       "prazo_confianca": "ausente",
       "pontuacao": 4,
@@ -193,8 +193,8 @@
         "processo seletivo"
       ],
       "visto_em": "2026-10-27T00:13:24+00:00",
-      "atualizado_em": "2026-11-30T23:06:13+00:00",
-      "revisao": 5
+      "atualizado_em": "2026-12-11T03:01:35+00:00",
+      "revisao": 6
     },
     {
       "id": "d25e6618b3d0e764",
@@ -289,6 +289,25 @@
       ],
       "visto_em": "2026-12-03T20:51:02+00:00",
       "atualizado_em": "2026-12-03T20:51:02+00:00",
+      "revisao": 1
+    },
+    {
+      "id": "5bc794f93ba067e6",
+      "url": "https://portalpadrao.ufma.br/dted/editais/edital-no-22-2026-processo-seletivo-para-mediador-pedagogico-residente-e-nao-residente-do-curso-de-especializacao-em-gestao-socioambiental-de-territorios-e-maretorios",
+      "titulo": "Edital Nº 22/2026 | Processo Seletivo para mediador pedagógico residente e não residente do Curso de Especialização em Gestão Socioambiental de Territórios e Maretórios",
+      "fonte": "sted-ufma",
+      "fonte_nome": "STED/UFMA",
+      "descricao": "Edital Nº 22/2026 - STED",
+      "publicado_em": null,
+      "modificado_em": "2026-12-10",
+      "prazo": null,
+      "prazo_confianca": "ausente",
+      "pontuacao": 4,
+      "motivos": [
+        "processo seletivo"
+      ],
+      "visto_em": "2026-12-11T03:01:30+00:00",
+      "atualizado_em": "2026-12-11T03:01:30+00:00",
       "revisao": 1
     },
     {
