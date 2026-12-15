@@ -1,12 +1,12 @@
 {
-  "gerado_em": "2026-12-13T01:47:39+00:00",
+  "gerado_em": "2026-12-15T07:19:06+00:00",
   "fontes": {
     "sted-ufma": {
       "nome": "STED/UFMA",
-      "ultima_rodada": "2026-12-13T01:47:31+00:00",
+      "ultima_rodada": "2026-12-15T07:18:53+00:00",
       "itens_ultima_rodada": 10,
       "falhas_seguidas": 0,
-      "ultimo_resultado": "2026-12-13",
+      "ultimo_resultado": "2026-12-15",
       "sigla": "UFMA",
       "cor": "#1F5C3D",
       "logo": null
@@ -16,10 +16,10 @@
       "sigla": "SECTI",
       "cor": "#8A4B10",
       "logo": null,
-      "ultima_rodada": "2026-12-13T01:47:34+00:00",
+      "ultima_rodada": "2026-12-15T07:19:01+00:00",
       "falhas_seguidas": 0,
       "itens_ultima_rodada": 10,
-      "ultimo_resultado": "2026-12-13"
+      "ultimo_resultado": "2026-12-15"
     }
   },
   "editais": [
@@ -43,6 +43,26 @@
       "visto_em": "2026-09-08T00:51:57+00:00",
       "atualizado_em": "2026-11-12T02:06:24+00:00",
       "revisao": 4
+    },
+    {
+      "id": "ba8af969724dc735",
+      "url": "https://portalpadrao.ufma.br/dted/editais/edital-no-35-2026-processo-seletivo-o-curso-de-especializacao-em-em-tecnologias-digitais-em-ambientes-educacionais-vagas-remanescentes",
+      "titulo": "Edital Nº 35/2026 | Processo Seletivo o Curso de Especialização em em Tecnologias Digitais em Ambientes Educacionais - VAGAS  REMANESCENTES",
+      "fonte": "sted-ufma",
+      "fonte_nome": "STED/UFMA",
+      "descricao": "Edital Nº 35/2026 - AGEUFMA",
+      "publicado_em": null,
+      "modificado_em": "2026-12-14",
+      "prazo": null,
+      "prazo_confianca": "ausente",
+      "pontuacao": 7,
+      "motivos": [
+        "processo seletivo",
+        "tecnologia"
+      ],
+      "visto_em": "2026-12-15T07:18:55+00:00",
+      "atualizado_em": "2026-12-15T07:18:55+00:00",
+      "revisao": 1
     },
     {
       "id": "c7bce62991c54572",
@@ -308,6 +328,25 @@
       ],
       "visto_em": "2026-12-11T03:01:30+00:00",
       "atualizado_em": "2026-12-11T03:01:30+00:00",
+      "revisao": 1
+    },
+    {
+      "id": "115d068caa1bc620",
+      "url": "https://portalpadrao.ufma.br/dted/editais/edital-no-28-2026-processo-seletivo-o-curso-de-especializacao-em-gestao-socioambiental-de-territorios-e-maretorios",
+      "titulo": "Edital Nº 28/2026 | Processo Seletivo o Curso de Especialização em Gestão Socioambiental de Territórios e Maretórios",
+      "fonte": "sted-ufma",
+      "fonte_nome": "STED/UFMA",
+      "descricao": "Edital Nº 28/2026 - AGEUFMA",
+      "publicado_em": null,
+      "modificado_em": "2026-12-14",
+      "prazo": null,
+      "prazo_confianca": "ausente",
+      "pontuacao": 4,
+      "motivos": [
+        "processo seletivo"
+      ],
+      "visto_em": "2026-12-15T07:18:58+00:00",
+      "atualizado_em": "2026-12-15T07:18:58+00:00",
       "revisao": 1
     },
     {
