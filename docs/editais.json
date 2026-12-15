@@ -1,9 +1,9 @@
 {
-  "gerado_em": "2026-12-15T07:19:06+00:00",
+  "gerado_em": "2026-12-15T15:17:43+00:00",
   "fontes": {
     "sted-ufma": {
       "nome": "STED/UFMA",
-      "ultima_rodada": "2026-12-15T07:18:53+00:00",
+      "ultima_rodada": "2026-12-15T15:14:15+00:00",
       "itens_ultima_rodada": 10,
       "falhas_seguidas": 0,
       "ultimo_resultado": "2026-12-15",
@@ -16,8 +16,8 @@
       "sigla": "SECTI",
       "cor": "#8A4B10",
       "logo": null,
-      "ultima_rodada": "2026-12-15T07:19:01+00:00",
-      "falhas_seguidas": 0,
+      "ultima_rodada": "2026-12-15T15:14:25+00:00",
+      "falhas_seguidas": 1,
       "itens_ultima_rodada": 10,
       "ultimo_resultado": "2026-12-15"
     }
@@ -347,6 +347,44 @@
       ],
       "visto_em": "2026-12-15T07:18:58+00:00",
       "atualizado_em": "2026-12-15T07:18:58+00:00",
+      "revisao": 1
+    },
+    {
+      "id": "a373a9018a5383fa",
+      "url": "https://portalpadrao.ufma.br/dted/editais/edital-no-34-2026-processo-seletivo-o-curso-de-especializacao-em-ensino-da-matematica-no-ensino-medio",
+      "titulo": "Edital Nº 34/2026 | Processo Seletivo o Curso de Especialização em Ensino da Matemática no Ensino Médio - VAGAS REMANESCENTES",
+      "fonte": "sted-ufma",
+      "fonte_nome": "STED/UFMA",
+      "descricao": "Edital Nº 34/2026 - AGEUFMA",
+      "publicado_em": null,
+      "modificado_em": "2026-12-15",
+      "prazo": null,
+      "prazo_confianca": "ausente",
+      "pontuacao": 4,
+      "motivos": [
+        "processo seletivo"
+      ],
+      "visto_em": "2026-12-15T15:14:19+00:00",
+      "atualizado_em": "2026-12-15T15:14:19+00:00",
+      "revisao": 1
+    },
+    {
+      "id": "76686752c86f7cc0",
+      "url": "https://portalpadrao.ufma.br/dted/editais/edital-no-33-2026-processo-seletivo-o-curso-de-especializacao-em-gestao-de-pessoas-na-era-digital-vagas-remanescentes",
+      "titulo": "Edital Nº 33/2026 | Processo Seletivo o Curso de Especialização em Gestão de Pessoas na Era Digital - VAGAS REMANESCENTES",
+      "fonte": "sted-ufma",
+      "fonte_nome": "STED/UFMA",
+      "descricao": "Edital Nº 33/2026 - AGEUFMA",
+      "publicado_em": null,
+      "modificado_em": "2026-12-15",
+      "prazo": null,
+      "prazo_confianca": "ausente",
+      "pontuacao": 4,
+      "motivos": [
+        "processo seletivo"
+      ],
+      "visto_em": "2026-12-15T15:14:22+00:00",
+      "atualizado_em": "2026-12-15T15:14:22+00:00",
       "revisao": 1
     },
     {
