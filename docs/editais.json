@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2027-01-01T17:58:26+00:00",
+  "gerado_em": "2027-01-02T01:51:06+00:00",
   "fontes": {
     "sted-ufma": {
       "nome": "STED/UFMA",
-      "ultima_rodada": "2027-01-01T17:55:50+00:00",
+      "ultima_rodada": "2027-01-02T01:48:30+00:00",
       "itens_ultima_rodada": 10,
-      "falhas_seguidas": 2,
+      "falhas_seguidas": 3,
       "ultimo_resultado": "2026-12-31",
       "sigla": "UFMA",
       "cor": "#1F5C3D",
@@ -16,8 +16,8 @@
       "sigla": "SECTI",
       "cor": "#8A4B10",
       "logo": null,
-      "ultima_rodada": "2027-01-01T17:57:20+00:00",
-      "falhas_seguidas": 2,
+      "ultima_rodada": "2027-01-02T01:50:00+00:00",
+      "falhas_seguidas": 3,
       "itens_ultima_rodada": 10,
       "ultimo_resultado": "2026-12-31"
     }
